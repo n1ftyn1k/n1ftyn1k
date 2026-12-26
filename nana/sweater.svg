@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="240" viewBox="0 0 480 240" role="img" aria-label="ONE">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="240" viewBox="0 0 480 240" role="img" aria-label="TWO">
 <style>.l{animation:b 1.4s steps(1) infinite}.m{animation-delay:.7s}@keyframes b{50%{fill:#553300}}@media (prefers-reduced-motion:reduce){.l{animation:none}}</style>
 <defs><pattern id="v" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 0L4 4L4 8L0 4ZM8 0L4 4L4 8L8 4Z" fill="#000" fill-opacity=".28"/></pattern></defs>
-<rect width="480" height="240" fill="#C8102E"/><rect y="80" width="480" height="80" fill="#B6FF00"/><rect width="480" height="240" fill="url(#v)"/>
+<rect width="480" height="240" fill="#FF2E93"/><rect y="80" width="480" height="80" fill="#B6FF00"/><rect width="480" height="240" fill="url(#v)"/>
 <circle class="l" cx="60" cy="40" r="10" fill="#FFD700"/><circle class="l m" cx="120" cy="40" r="10" fill="#FF2E93"/>
-<text x="240" y="135" font-size="40" font-family="monospace" text-anchor="middle">ONE</text></svg>
+<text x="240" y="135" font-size="40" font-family="monospace" text-anchor="middle">TWO</text></svg>
