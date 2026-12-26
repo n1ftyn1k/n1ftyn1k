@@ -1,11 +1,14 @@
-# Nikhil Mahajan
+# N1fty N1k
 
-I build small, useful things with AI agents.
+Enterprise architect by day: Azure, cloud and AI-assisted governance. After hours I build tools for the Indian markets and small projects with AI agents, and I play pickleball.
 
-- [oncall-voice-agent](https://github.com/n1ftyn1k/oncall-voice-agent): an on-call engineer you can phone
-- [house-notes](https://github.com/n1ftyn1k/house-notes): the note you leave your pet sitter, as a page that answers back
-- [dhan-gateway](https://github.com/n1ftyn1k/dhan-gateway): a gateway for the Dhan trading API
-- [purl-request](https://github.com/n1ftyn1k/purl-request): a grandma who knits my commits into an ugly sweater
+- [dhan-gateway](https://github.com/n1ftyn1k/dhan-gateway): one Dhan login shared by all your trading scripts, with option chains, Greeks and candles for Indian markets. On [PyPI](https://pypi.org/project/dhan-gateway/).
+- [oncall-voice-agent](https://github.com/n1ftyn1k/oncall-voice-agent): calls the engineer on call when a build breaks, explains the failure, and opens a revert only after you say "confirm". Tested over text so far; real phone calls come next.
+- [purl-request](https://github.com/n1ftyn1k/purl-request): a grandma who knits my commits into an ugly sweater ([live](https://n1ftyn1k.github.io/purl-request/))
+- [house-notes](https://github.com/n1ftyn1k/house-notes): the note you leave your pet sitter, as a page that answers back ([live](https://n1ftyn1k.github.io/house-notes/))
+- [near-date-food](https://github.com/n1ftyn1k/near-date-food): a one-day hackathon build that lists the food a food bank must move before its date. Sample data only.
+
+Merged elsewhere: [opensky #883](https://github.com/saadkamal/opensky/pull/883), an error message that says when it was the speech server that disconnected.
 
 <!-- nana:start -->
 <a href="https://n1ftyn1k.github.io/purl-request/"><img src="nana/sweater.svg" width="100%" alt="An ugly sweater that says: A NEW EXCUSE? BRING IT OVER. I WILL FEED IT"></a>
