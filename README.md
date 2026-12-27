@@ -8,7 +8,10 @@ Enterprise architect by day: Azure, cloud and AI-assisted governance. After hour
 - [house-notes](https://github.com/n1ftyn1k/house-notes): the note you leave your pet sitter, as a page that answers back ([live](https://n1ftyn1k.github.io/house-notes/))
 - [near-date-food](https://github.com/n1ftyn1k/near-date-food): a one-day hackathon build that lists the food a food bank must move before its date. Sample data only.
 
-Merged elsewhere: [opensky #883](https://github.com/saadkamal/opensky/pull/883), an error message that says when it was the speech server that disconnected.
+Merged elsewhere:
+
+- [DeskDive](https://github.com/lymvista/DeskDive): fixed [six settings lost when loading older profiles](https://github.com/lymvista/DeskDive/pull/377), fixed [a voice setting that blocked the switch from Gemini Live to HTTP](https://github.com/lymvista/DeskDive/pull/376), and [documented the Gemini settings](https://github.com/lymvista/DeskDive/pull/375).
+- [opensky #883](https://github.com/saadkamal/opensky/pull/883): an error message that says when it was the speech server that disconnected.
 
 <!-- nana:start -->
 <a href="https://n1ftyn1k.github.io/purl-request/"><img src="nana/sweater.svg" width="100%" alt="An ugly sweater that says: A NEW EXCUSE? BRING IT OVER. I WILL FEED IT"></a>
