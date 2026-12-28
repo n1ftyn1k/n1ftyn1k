@@ -10,6 +10,7 @@ Enterprise architect by day: Azure, cloud and AI-assisted governance. After hour
 
 Merged elsewhere:
 
+- [PostHog](https://github.com/PostHog): [linked nested .NET exceptions to their parents](https://github.com/PostHog/posthog-dotnet/pull/451) in error reports, and [made the Django middleware send only the first forwarded IP address](https://github.com/PostHog/posthog-python/pull/1453) instead of the whole list.
 - [DeskDive](https://github.com/lymvista/DeskDive): fixed [six settings lost when loading older profiles](https://github.com/lymvista/DeskDive/pull/377), fixed [a voice setting that blocked the switch from Gemini Live to HTTP](https://github.com/lymvista/DeskDive/pull/376), and [documented the Gemini settings](https://github.com/lymvista/DeskDive/pull/375).
 - [opensky #883](https://github.com/saadkamal/opensky/pull/883): an error message that says when it was the speech server that disconnected.
 
