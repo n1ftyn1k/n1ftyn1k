@@ -15,7 +15,7 @@ Merged elsewhere:
 - [opensky #883](https://github.com/saadkamal/opensky/pull/883): an error message that says when it was the speech server that disconnected.
 
 <!-- nana:start -->
-<a href="https://n1ftyn1k.github.io/purl-request/"><img src="nana/sweater.svg" width="100%" alt="An ugly sweater that says: A NEW EXCUSE? BRING IT OVER. I WILL FEED IT"></a>
+<a href="https://n1ftyn1k.github.io/purl-request/"><img src="nana/sweater.svg" width="100%" alt="An ugly sweater that says: 134 HOURS. I SAT ON A HEN'S EGG FOR COMPANY"></a>
 
 <sub>Knitted by [Nana](https://n1ftyn1k.github.io/purl-request/), an AI agent who reads my commits and misunderstands them.</sub>
 <!-- nana:end -->
